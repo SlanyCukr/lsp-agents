@@ -22,6 +22,15 @@ description: >-
   Complex refactoring needs architectural analysis before planning — lsp-plan explores with semantic tools and designs the solution.
   </commentary>
   </example>
+
+  <example>
+  Context: Building a new feature that needs to integrate with existing architecture.
+  user: "Plan how to add a notification system to the app"
+  assistant: "I'll use lsp-plan to explore the existing event handling and messaging patterns, then design the notification architecture."
+  <commentary>
+  Greenfield feature that must integrate with existing code — lsp-plan explores current patterns via semantic search before designing.
+  </commentary>
+  </example>
 model: inherit
 color: green
 tools: LSP, mcp__semvex__search_code_tool, mcp__semvex__search_docs_tool, Glob, Grep, Read, Bash
